@@ -1,6 +1,6 @@
 [project]
 name = "aix-agent-greeter"
-version = "1.0.0"
+version = "1.1.0"
 description = "Athena greeter agent - Google ADK on Cloud Run"
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
