@@ -18,7 +18,9 @@ from app.telemetry import setup_tracing
 logging.basicConfig(level=settings.LOG_LEVEL)
 logger = logging.getLogger(settings.APP_NAME)
 
-app = FastAPI(title="Athena Greeter Agent", version="1.0.0")
+APP_VERSION = "1.2.0"
+
+app = FastAPI(title="Athena Greeter Agent", version=APP_VERSION)
 setup_tracing(app)
 
 # Same id rule as the other Athena agents (Vertex AI session id pattern).
@@ -47,6 +49,7 @@ async def health_check():
     return {
         "status": "ok",
         "service": settings.APP_NAME,
+        "version": APP_VERSION,
         "revision": os.environ.get("K_REVISION"),
     }
 
