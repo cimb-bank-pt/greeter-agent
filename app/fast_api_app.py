@@ -18,7 +18,7 @@ from app.telemetry import setup_tracing
 logging.basicConfig(level=settings.LOG_LEVEL)
 logger = logging.getLogger(settings.APP_NAME)
 
-APP_VERSION = "1.2.0"
+APP_VERSION = "1.2.1"
 
 app = FastAPI(title="Athena Greeter Agent", version=APP_VERSION)
 setup_tracing(app)

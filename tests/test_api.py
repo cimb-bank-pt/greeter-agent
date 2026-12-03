@@ -10,7 +10,7 @@ def test_health_reports_revision(monkeypatch):
     body = client.get("/health").json()
     assert body["status"] == "ok"
     assert body["revision"] == "aix-agent-greeter-r1a2b3c4d"
-    assert body["version"] == "1.2.0"
+    assert body["version"] == "1.2.1"
 
 
 def test_chat_success(monkeypatch):
